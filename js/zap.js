@@ -1,5 +1,5 @@
 // >>> Preencha aqui o WhatsApp do Ursão (com DDD). Ex.: "11 91234-5678"
-const WHATSAPP_NUMERO = "5511956068873";
+const WHATSAPP_NUMERO = "5511926176028";
 
 const MENSAGEM = "Oi, Ursão! Quero um orçamento.";
 
