@@ -1,0 +1,87 @@
+/* Fontes: se os arquivos em ../fonts existirem, são usados; senão, fallback do sistema. */
+@font-face { font-family: "Nunito"; font-weight: 400 800; font-display: swap; src: local("Nunito"), url("../fonts/nunito.woff2") format("woff2"); }
+@font-face { font-family: "Titulo"; font-weight: 800; font-display: swap; src: local("Archivo ExtraBold"), local("Archivo"), url("../fonts/titulo.woff2") format("woff2"); }
+
+:root {
+  --marrom: #3B2418;
+  --creme: #F6EBDD;
+  --laranja: #E8722A;
+  --marrom-medio: #7A4A2E;
+  --txt: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --tit: "Titulo", "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--txt); font-size: 18px; line-height: 1.5; color: var(--marrom); background: var(--creme); padding-bottom: 84px; }
+.wrap { width: min(1080px, 100% - 40px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--tit); font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; margin: 0; }
+h1 { font-size: clamp(2.6rem, 9vw, 5.2rem); }
+h2 { font-size: clamp(2rem, 6vw, 3.4rem); }
+h3 { font-size: 1.3rem; letter-spacing: -0.01em; line-height: 1.15; }
+p { margin: 0; }
+.sobretitulo { font-weight: 800; letter-spacing: .22em; font-size: .85rem; color: var(--laranja); margin-bottom: 14px; }
+.sobretitulo.marrom { color: var(--marrom-medio); }
+
+/* topo */
+.topo { background: var(--marrom); color: var(--creme); position: sticky; top: 0; z-index: 10; }
+.topo-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 12px; }
+.marca { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; }
+.marca-txt { display: flex; flex-direction: column; line-height: 1; }
+.marca-txt strong { font-family: var(--tit); font-size: 1.7rem; letter-spacing: -0.02em; }
+.marca-txt small { color: var(--laranja); font-weight: 800; letter-spacing: .2em; font-size: .6rem; margin-top: 4px; }
+
+/* botões */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 800; text-decoration: none; border-radius: 12px; padding: 12px 18px; cursor: pointer; }
+.btn-laranja { background: var(--laranja); color: var(--marrom); }
+.btn-laranja:hover { filter: brightness(1.08); }
+.btn-grande { font-size: 1.15rem; padding: 18px 28px; margin-top: 28px; }
+.btn.em-breve { opacity: .75; cursor: default; }
+.topo-btn { display: none; }
+
+/* herói */
+.heroi { background: var(--marrom); color: var(--creme); padding: 48px 0 56px; }
+.heroi h1 { max-width: 12ch; margin-bottom: 22px; }
+.lead { font-size: 1.2rem; max-width: 34em; opacity: .92; }
+.regiao { margin-top: 14px; font-size: .95rem; opacity: .75; }
+.trio { list-style: none; padding: 0; margin: 36px 0 0; display: grid; gap: 14px; }
+.trio li { border-top: 2px solid rgba(232,114,42,.5); padding-top: 12px; font-weight: 600; }
+.trio b { font-weight: 800; }
+
+/* seções */
+section { padding: 56px 0; }
+.creme { background: var(--creme); }
+.passos { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 26px; }
+.passos li { display: flex; gap: 18px; align-items: flex-start; }
+.num { flex: none; width: 52px; height: 52px; border-radius: 50%; background: var(--laranja); color: var(--marrom); display: grid; place-items: center; font-family: var(--tit); font-weight: 800; font-size: 1.5rem; }
+.num-escuro { background: var(--marrom); color: var(--creme); }
+.passos p { margin-top: 6px; }
+
+.laranja { background: var(--laranja); }
+.laranja .sobretitulo { color: var(--marrom); }
+.cartoes { display: grid; gap: 16px; margin-top: 30px; }
+.cartoes article { background: var(--creme); padding: 24px; border-radius: 6px; }
+.cartoes article.escuro { background: var(--marrom); color: var(--creme); }
+.cartoes p { margin-top: 10px; }
+.servicos { margin-top: 26px; font-weight: 800; }
+
+.final { background: var(--marrom); color: var(--creme); text-align: center; }
+.final-in { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.final-in p { max-width: 28em; opacity: .9; }
+.final .btn-grande { margin-top: 10px; }
+
+.rodape { background: #2b1910; color: var(--creme); padding: 22px 0; font-size: .9rem; text-align: center; }
+.rodape small { color: var(--laranja); font-weight: 800; letter-spacing: .15em; font-size: .7rem; }
+
+/* botão fixo (celular) */
+.zap-fixo { position: fixed; left: 14px; right: 14px; bottom: 14px; z-index: 20; padding: 16px; font-size: 1.05rem; box-shadow: 0 6px 20px rgba(0,0,0,.35); }
+
+@media (min-width: 768px) {
+  body { padding-bottom: 0; }
+  .zap-fixo { display: none; }
+  .topo-btn { display: inline-flex; }
+  .trio { grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .cartoes { grid-template-columns: 1fr 1fr; }
+  .passos { grid-template-columns: 1fr 1fr; gap: 34px 44px; }
+  .heroi { padding: 88px 0 96px; }
+  section { padding: 84px 0; }
+}

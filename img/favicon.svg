@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="430 450 1070 780" role="img" aria-label="Ursão">
+<rect x="-9999" y="-9999" width="30000" height="30000" fill="#E8722A"/><g>
+<circle cx="680" cy="716" r="125" fill="#3B2418"/><circle cx="1251" cy="716" r="125" fill="#3B2418"/>
+<path d="M965 535 L1405 868 V1040 Q1405 1115 1310 1115 H622 Q527 1115 527 1040 V868 Z" fill="#3B2418"/>
+<circle cx="651" cy="677" r="53" fill="#F6EBDD"/><circle cx="1280" cy="677" r="53" fill="#F6EBDD"/>
+<path d="M660 955 L965 705 L1271 955" fill="none" stroke="#F6EBDD" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="822" cy="1030" r="48" fill="#F6EBDD"/><circle cx="1108" cy="1030" r="48" fill="#F6EBDD"/>
+<ellipse cx="965" cy="1260" rx="182" ry="130" fill="#F6EBDD"/>
+<path d="M889 1204 Q965 1165 1041 1204 Q1010 1285 965 1292 Q920 1285 889 1204 Z" fill="#3B2418"/>
+<path d="M899 1327 Q965 1362 1032 1327" fill="none" stroke="#3B2418" stroke-width="20" stroke-linecap="round"/>
+</g></svg>
